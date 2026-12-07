@@ -1,4 +1,4 @@
-# Hi, I'm Jaya 👋
+# Hi, I'm Jai 👋
 
 ## Agentic AI Architect — Learning by Building
 
