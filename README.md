@@ -2,7 +2,7 @@
 
 ## Agentic AI Architect — Learning by Building
 
-I am working through a **460-topic Agentic AI curriculum** and turning every major concept into a tested implementation, an architecture note, and a short visual lesson.
+I am working through a ** Agentic AI curriculum** and turning every major concept into a tested implementation, an architecture note, and a short visual lesson.
 
 ### My learning system
 
